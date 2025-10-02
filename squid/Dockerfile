@@ -4,7 +4,7 @@ RUN apk add --no-cache squid openssl bash apache2-utils expect
 
 WORKDIR /etc/squid/
 
-COPY auth.sh allowed_hostnames allowed_ips banned_ips squid.conf certs/privkey.pem certs/fullchain.pem entrypoint.sh digest_user.exp ./
+COPY auth.sh allowed_hostnames allowed_ips banned_ips squid.conf entrypoint.sh digest_user.exp ./
 RUN chmod +x /etc/squid/auth.sh /etc/squid/entrypoint.sh /etc/squid/digest_user.exp
 
 USER root
